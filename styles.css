@@ -22,3 +22,17 @@ dialog{color:var(--ink);border:0;background:var(--paper);border-radius:14px;padd
 .site-header .icon-btn:hover{background:#ffffff10}
 .footer-top .brand-logo{height:100px;width:150px}
 @media(max-width:760px){.site-header nav{background:var(--green)}.footer-top .brand-logo{height:115px;width:160px}.menu-header .brand-logo{width:100px;height:72px}}
+
+/* Cardápio completo, porções e adicionais */
+.menu-toolbar{flex-direction:column;align-items:stretch;gap:18px}
+.menu-toolbar .search-box{width:min(440px,100%);align-self:flex-end}
+.filters{gap:7px}.filter{font-size:.8rem;padding:10px 15px}
+.promo-notice{background:#edf2e6;border:1px solid #d5dfc9;border-left:4px solid var(--green);padding:18px 22px;margin:0 0 24px;border-radius:6px}
+.promo-notice strong{font-size:.9rem}.promo-notice p{font-size:.8rem;color:var(--muted);margin:5px 0 0}
+.pizza-extras{padding:20px 0 4px;border:0;border-top:1px solid var(--line);margin:22px 0 15px}
+.pizza-extras legend{font-size:.85rem;font-weight:700;padding-right:12px}
+.extras-note{font-size:.73rem;color:var(--muted);margin-top:-8px}
+.ingredient-check{display:flex;align-items:center;gap:10px;font-size:.82rem;margin:15px 0 20px;cursor:pointer}
+.ingredient-check input{height:18px;width:18px;accent-color:var(--green)}
+.address-line{font-size:.9rem;margin-bottom:22px}.address-line strong{display:block;font-size:.66rem;color:var(--muted);letter-spacing:.08em;margin-bottom:6px}
+@media(max-width:760px){.menu-toolbar .filters{flex-wrap:nowrap;overflow-x:auto;justify-content:start;padding:3px 2px 10px;scrollbar-width:thin}.filter{flex:0 0 auto;padding:10px 14px;font-size:.77rem}.menu-toolbar .search-box{width:100%}.promo-notice{padding:15px 16px}.promo-notice strong{font-size:.82rem}.promo-notice p{font-size:.75rem}.ingredient-check{font-size:.8rem}}
